@@ -30,12 +30,28 @@ Below, we've provided an outline for your response but feel free to modify it as
 
 ### Response
 
-[Replace with your explanation of the concept with an analogy]
+1. According to MDN, a function are lines of codes store which can be activate with a single command this is made so you can reuse said codes without needing to edit anything.
+2. You can think of a function like a multi purpose cooker which you can cook different foods by changing which mode you want to cook your food with.
+3.    
 
 Check out this example:
 
 ```js
-// Add your example here
+const multiCooker = (cook,type) => {
+    // 1. first we make an arrow function
+    // 2. in the function the parameter are what we're cookinng and what cooking mode we're using
+  const mode = ['Air Fry', 'Bake','Pressure Cook', 'Steam','Broil','Slow Cook']
+if (typeof type === 'number'){
+  return `I'm gonna cook ${cook} on the ${mode[type - 1]} setting.`
+  // 3. This code block is here allow us to chose what cooking mode we're gonna use as long as type is a number
+  // 4. once we're done with our code, we'll give the output in a return statement
+}
+}
+
+console.log(multiCooker('chicken',1))
 ```
 
-[Replace with your explanation of the example and explanation of the syntax]
+1. An arrow function is a shorter and faster way of making a function.
+2. Parameter are the variable that are passed in.to the function when it is called.
+3. Code block is the lines of code in a function.
+4. The return statement is what the function output.
